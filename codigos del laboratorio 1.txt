@@ -1,0 +1,100 @@
+primer video 
+
+sudo dnf group list
+sudo dnf install @cinnamon-desktop-environment
+sudo systemctl set-default graphical.target
+reboot
+
+//-------------------------------------------------------
+
+segundo video
+
+nmcli connection show
+nmcli device status 
+nmcli con mod ens160 ipv4.addresses 192.168.1.30/24
+nmcli con mod ens160 ipv4.gateway 192.168.1.1
+nmcli con mod ens160 ipv4.dns 8.8.8.8
+nmcli con mod ens160 ipv4.dns 8.8.4.4
+nmcli con mod ens160 ipv4.method manual
+nmcli con up  ens160 
+
+ifconfig
+
+nmcli con delete ens160 
+nmcli con add type ethernet con-name ens160 ifname ens160
+nmcli con up ens160
+
+ifconfig
+clear
+
+
+
+*DESPUES DE CONFIGURARLO POR LA INTERFAZ GRAFICA*
+nmcli con up ens160
+ifconfig
+
+
+//---------------------------------------------------------
+
+
+tercer video
+
+sudo adduser Carlos
+sudo passwd Carlos
+2
+2
+sudo usermod -aG wheel Carlos
+sudo groupadd Guest
+sudo adduser Invitados
+sudo usermod -aG Guest Invitados
+sudo userdel - r Carlos
+sudo groupdel Guest
+
+
+//---------------------------------------------------------
+
+cuarto video 
+
+cd Escritorio
+mkdir materia
+cd materia
+touch estudiante.txt
+vi estudiante.txt
+i
+:w
+:q
+cat estudiante.txt
+tac estudiante.txt
+ls -l
+chmod 700 estudiante.txt
+ls -l
+chmod g+rwx estudiante.txt
+ls -l
+chmod u-rwx estudiante.txt
+ls -l
+chmod 777 estudiante.txt
+pwd
+cd ..
+mkdir materia2
+cp materia/estudiante.txt materia2/
+cd materia2
+ls
+cat estudiante.txt
+clear
+cd ..
+ls
+rm -r materia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
