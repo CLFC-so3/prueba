@@ -61,6 +61,8 @@ cd materia
 touch estudiante.txt
 vi estudiante.txt
 i
+carlos luis feliz catano
+20250892
 :w
 :q
 cat estudiante.txt
@@ -84,6 +86,7 @@ clear
 cd ..
 ls
 rm -r materia
+
 
 
 
